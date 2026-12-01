@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../assets/icon.png">
+<title>Términos de uso – ManabiKey</title><style>
+:root{--o:#E8803A;--o2:#F59A4F;--pale:#FDF4EC;--chip:#FCE9DA;--fg:#1c1c1e;--sub:#6b6b70;--bg:#fff;--card:#fff;--line:#ececee;--foot:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--sub:#a1a1a6;--bg:#111113;--card:#1c1c1e;--line:#2c2c2e;--foot:#1a1a1c;--pale:#24190f;--chip:#3a2615}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--o)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);font-weight:800;font-size:24px;letter-spacing:-.01em}
+.brand img{width:44px;height:44px;border-radius:11px}
+.sp{flex:1}
+.lang{position:relative}
+.lang select{appearance:none;-webkit-appearance:none;border:none;background:transparent;color:var(--sub);font:inherit;font-size:15px;padding:6px 22px 6px 6px;cursor:pointer}
+.lang:after{content:"⌄";position:absolute;right:4px;top:2px;color:var(--sub);pointer-events:none}
+.menu-btn{border:none;background:none;padding:8px;cursor:pointer;color:var(--fg)}
+.menu-btn span{display:block;width:20px;height:2px;background:currentColor;margin:5px 0;border-radius:2px}
+.menu-btn span:last-child{width:14px}
+.drawer{display:none;max-width:960px;margin:0 auto;padding:0 20px 14px}
+.drawer.open{display:block}.drawer a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none;border-top:1px solid var(--line)}
+.hero{background:var(--pale);text-align:center;padding:48px 20px 56px}
+.hero .ic{width:96px;height:96px;border-radius:50%;background:var(--chip);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.eyebrow{color:var(--o);font-weight:700;letter-spacing:.04em;font-size:15px;margin:0 0 10px}
+.hero h1{margin:0 auto 16px;font-size:clamp(30px,7vw,46px);line-height:1.3;font-weight:900;letter-spacing:-.01em;max-width:720px}
+.hero p.sub{color:var(--sub);margin:0;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 56px}
+.center{text-align:center}.wrap h2{font-size:clamp(24px,5vw,30px);margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.row{display:flex;gap:16px;align-items:center;text-align:left}
+.badge{width:64px;height:64px;flex:none;border-radius:16px;background:var(--chip);display:flex;align-items:center;justify-content:center}
+.row b{display:block;font-size:20px}.row small{color:var(--sub);font-size:15px}
+.btn{display:block;margin:20px 0 14px;background:var(--o);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:16px}
+.btn:active{opacity:.85}
+.mailrow{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--sub);font-size:15px;word-break:break-all}
+.copy{border:none;background:none;color:var(--sub);cursor:pointer;padding:4px;display:flex;align-items:center;gap:4px;font:inherit;font-size:13px}
+h3.sec{font-size:24px;margin:40px 0 14px}
+details{border:1px solid var(--line);border-radius:18px;margin:0 0 12px;background:var(--card)}
+summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+details p{margin:0;padding:0 20px 18px;color:var(--sub)}
+.doc{max-width:760px;margin:0 auto;padding:36px 20px 56px}
+.doc h1{font-size:clamp(26px,6vw,34px);margin:0 0 6px}
+.doc h2{font-size:18px;margin:30px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+.doc li{margin:4px 0}
+footer{background:var(--foot);text-align:center;padding:36px 20px 44px;color:var(--sub)}
+footer .name{font-size:24px;font-weight:600;color:var(--fg);margin-bottom:8px}
+footer nav a{color:var(--sub);text-decoration:none;margin:0 14px}footer nav span{opacity:.5}
+footer .c{margin-top:12px;font-size:15px}
+</style><script>
+function mkCopy(b){navigator.clipboard&&navigator.clipboard.writeText(b.dataset.v).then(function(){var t=b.querySelector('em');var o=t.textContent;t.textContent=b.dataset.done;setTimeout(function(){t.textContent=o},1500)})}
+function mkMenu(){document.getElementById('drawer').classList.toggle('open')}
+</script></head>
+<body><div class="top"><div class="in">
+<a class="brand" href="../es/index.html"><img src="../assets/icon.png" alt="">ManabiKey</a><div class="sp"></div>
+<label class="lang"><select aria-label="Language" onchange="location.href=this.value"><option value="../ja/terms.html">日本語</option><option value="../en/terms.html">English</option><option value="../fr/terms.html">Français</option><option value="../ko/terms.html">한국어</option><option value="../zh-Hans/terms.html">简体中文</option><option value="../es/terms.html" selected>Español</option></select></label>
+<button class="menu-btn" aria-label="Menú" onclick="mkMenu()"><span></span><span></span><span></span></button>
+</div><nav class="drawer" id="drawer"><a href="../es/index.html">Soporte</a><a href="../es/privacy.html">Política de privacidad</a><a href="../es/terms.html">Términos de uso</a></nav></div>
+<main class="doc"><h1>Términos de uso</h1><p>Estos Términos de uso (los «Términos») establecen las condiciones para usar la app para iPhone «ManabiKey» (la «App»). Léelos antes de usar la App. Al usar la App, aceptas estos Términos.</p>
+<h2>1. Finalidad de la App</h2>
+<p>La App te ayuda a estudiar gestionando tus metas, con temporizadores de estudio y descanso, y limitando apps mientras estudias.</p>
+<h2>2. Sin garantía de resultados</h2>
+<ul><li>La App no garantiza resultados de aprendizaje, mejores notas ni aprobar ningún examen o certificación.</li><li>Las horas de estudio orientativas para exámenes son valores de referencia basados en información pública. No se garantiza su exactitud ni actualidad.</li><li>Los planes de estudio y las propuestas de ajuste son estimaciones calculadas a partir de lo que introduces y de tus registros.</li></ul>
+<h2>3. Límites de apps y restricciones de iOS</h2>
+<ul><li>Los límites usan el sistema Tiempo de uso de Apple (Family Controls). Debes permitir el acceso a Tiempo de uso para usarlos.</li><li>Mientras estudias se limitan todas las apps, incluidas las que instales después, salvo las que registres como «Permitidas» o «Con límite de tiempo». Tras la primera configuración, los cambios de clasificación se aplican 24 horas más tarde. Los límites empiezan al iniciar el estudio y se quitan en los descansos y al terminar. Hasta cumplir tu meta de estudio (tiempo o tarea) no puedes descansar ni terminar de forma normal; si necesitas quitar los límites antes, usa el desbloqueo de emergencia en Ajustes.</li><li>Por el funcionamiento de iOS, los límites pueden empezar o terminar con unos minutos de retraso.</li><li>Algunas apps y funciones no se pueden limitar por restricciones de iOS. Los límites también pueden no funcionar bien si iOS tiene un error o cambia su comportamiento.</li><li>El uso de las apps limitadas se cuenta a partir del tiempo que informa iOS, por lo que puede diferir ligeramente del uso real.</li><li>Algunas acciones que aflojan los límites, como terminar o cambiar una meta, se aplican al día siguiente si no has alcanzado la meta de ese día.</li><li>No limites apps que uses para contactar, como Teléfono y Mensajes (ponlas en «Siempre permitidas» para usarlas al estudiar). Emergencia SOS y las llamadas de emergencia desde la pantalla bloqueada son parte de iOS y la App nunca las limita.</li><li>Si retiras el acceso a Tiempo de uso en Ajustes o eliminas la App, se quitan los límites de la App.</li><li>Si configuras el bloqueo al exceder el descanso, al pasarte ese tiempo vuelven automáticamente los mismos límites que al estudiar (desactivado por defecto). Tu primera sesión es de prueba y en ella los límites se pueden cambiar al instante.</li></ul>
+<h2>4. Desbloqueo de emergencia</h2>
+<ul><li>El desbloqueo de emergencia es siempre gratuito y está disponible en cualquier momento, sin esperas ni condiciones. Quita al instante todos los límites de la App.</li><li>La fecha y hora de cada desbloqueo de emergencia, y el motivo elegido (opcional), se registran en tu dispositivo.</li><li>Si necesitas contactar con alguien con urgencia, usa el desbloqueo de emergencia sin dudarlo.</li></ul>
+<h2>5. Plan de pago (ManabiKey Pro)</h2>
+<ul><li>El plan de pago es una suscripción mensual o anual con renovación automática. La compra y el pago se realizan a través del App Store de Apple. El precio es el que aparece en la pantalla de compra.</li><li>La prueba gratuita solo está disponible para usuarios que cumplan los requisitos. Al terminar, el plan de pago empieza automáticamente salvo que lo canceles.</li><li>La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes del final del periodo actual. La renovación se cobra en las 24 horas previas al final del periodo.</li><li>Puedes cancelarla desde las suscripciones de tu cuenta de Apple en la app Ajustes, o desde «Gestionar suscripción» en la pantalla del plan de pago de la App. Eliminar la App no cancela la suscripción.</li><li>Los reembolsos se rigen por los procedimientos y condiciones de Apple. El desarrollador no puede tramitar reembolsos.</li><li>Si cambias de dispositivo, usa «Restaurar compras» en la App.</li><li>Si el plan de pago termina, tus registros, metas y demás datos no se eliminan; solo dejan de estar disponibles las funciones de pago. Si termina durante una concentración, esa concentración continúa igual.</li></ul>
+<h2>6. Conductas prohibidas</h2>
+<p>No debes:</p>
+<ul><li>Infringir la ley, el orden público o las buenas costumbres</li><li>Usar la App para limitar o vigilar el dispositivo de otra persona sin su consentimiento</li><li>Modificar la App, aplicarle ingeniería inversa o usar funciones de pago por medios indebidos</li><li>Interferir en la App o en la actividad del desarrollador</li></ul>
+<h2>7. Exención de responsabilidad</h2>
+<ul><li>El desarrollador no garantiza que la App sea completa, exacta o esté disponible de forma continua, ni que se ajuste a un propósito concreto.</li><li>Los datos de la App se guardan solo en tu dispositivo. Si se pierden por avería o pérdida del dispositivo, eliminación de la App, etc., el desarrollador no puede recuperarlos.</li><li>El desarrollador no responde de los daños producidos sin culpa suya, por ejemplo por el funcionamiento, errores o cambios de iOS.</li><li>Si un daño se debe a culpa del desarrollador, este responde de él. Salvo dolo o negligencia grave, la responsabilidad se limita a los daños directos que se producirían normalmente.</li><li>Estos Términos no limitan los derechos que te reconocen la normativa de consumo u otras leyes aplicables. Si alguna parte se declara inválida, el resto sigue vigente.</li></ul>
+<h2>8. Cambios en estos Términos</h2>
+<p>El desarrollador puede modificar estos Términos conforme a la ley aplicable. Antes de que un cambio entre en vigor, anunciará su contenido y fecha de efecto en la App o por otro medio adecuado.</p>
+<h2>9. Contacto</h2>
+<p>Para preguntas sobre estos Términos, escribe a:<br><a href="mailto:manabikeysupport@gmail.com">manabikeysupport@gmail.com</a></p>
+<p>Última actualización: 28 de noviembre de 2026</p></main>
+<footer><div class="name">ManabiKey</div><nav><a href="../es/privacy.html">Política de privacidad</a><span>|</span><a href="../es/terms.html">Términos de uso</a></nav>
+<div class="c">© 2026 ManabiKey</div></footer>
+</body></html>

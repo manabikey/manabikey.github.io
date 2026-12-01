@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../assets/icon.png">
+<title>隐私政策 – ManabiKey</title><style>
+:root{--o:#E8803A;--o2:#F59A4F;--pale:#FDF4EC;--chip:#FCE9DA;--fg:#1c1c1e;--sub:#6b6b70;--bg:#fff;--card:#fff;--line:#ececee;--foot:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--sub:#a1a1a6;--bg:#111113;--card:#1c1c1e;--line:#2c2c2e;--foot:#1a1a1c;--pale:#24190f;--chip:#3a2615}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--o)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);font-weight:800;font-size:24px;letter-spacing:-.01em}
+.brand img{width:44px;height:44px;border-radius:11px}
+.sp{flex:1}
+.lang{position:relative}
+.lang select{appearance:none;-webkit-appearance:none;border:none;background:transparent;color:var(--sub);font:inherit;font-size:15px;padding:6px 22px 6px 6px;cursor:pointer}
+.lang:after{content:"⌄";position:absolute;right:4px;top:2px;color:var(--sub);pointer-events:none}
+.menu-btn{border:none;background:none;padding:8px;cursor:pointer;color:var(--fg)}
+.menu-btn span{display:block;width:20px;height:2px;background:currentColor;margin:5px 0;border-radius:2px}
+.menu-btn span:last-child{width:14px}
+.drawer{display:none;max-width:960px;margin:0 auto;padding:0 20px 14px}
+.drawer.open{display:block}.drawer a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none;border-top:1px solid var(--line)}
+.hero{background:var(--pale);text-align:center;padding:48px 20px 56px}
+.hero .ic{width:96px;height:96px;border-radius:50%;background:var(--chip);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.eyebrow{color:var(--o);font-weight:700;letter-spacing:.04em;font-size:15px;margin:0 0 10px}
+.hero h1{margin:0 auto 16px;font-size:clamp(30px,7vw,46px);line-height:1.3;font-weight:900;letter-spacing:-.01em;max-width:720px}
+.hero p.sub{color:var(--sub);margin:0;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 56px}
+.center{text-align:center}.wrap h2{font-size:clamp(24px,5vw,30px);margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.row{display:flex;gap:16px;align-items:center;text-align:left}
+.badge{width:64px;height:64px;flex:none;border-radius:16px;background:var(--chip);display:flex;align-items:center;justify-content:center}
+.row b{display:block;font-size:20px}.row small{color:var(--sub);font-size:15px}
+.btn{display:block;margin:20px 0 14px;background:var(--o);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:16px}
+.btn:active{opacity:.85}
+.mailrow{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--sub);font-size:15px;word-break:break-all}
+.copy{border:none;background:none;color:var(--sub);cursor:pointer;padding:4px;display:flex;align-items:center;gap:4px;font:inherit;font-size:13px}
+h3.sec{font-size:24px;margin:40px 0 14px}
+details{border:1px solid var(--line);border-radius:18px;margin:0 0 12px;background:var(--card)}
+summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+details p{margin:0;padding:0 20px 18px;color:var(--sub)}
+.doc{max-width:760px;margin:0 auto;padding:36px 20px 56px}
+.doc h1{font-size:clamp(26px,6vw,34px);margin:0 0 6px}
+.doc h2{font-size:18px;margin:30px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+.doc li{margin:4px 0}
+footer{background:var(--foot);text-align:center;padding:36px 20px 44px;color:var(--sub)}
+footer .name{font-size:24px;font-weight:600;color:var(--fg);margin-bottom:8px}
+footer nav a{color:var(--sub);text-decoration:none;margin:0 14px}footer nav span{opacity:.5}
+footer .c{margin-top:12px;font-size:15px}
+</style><script>
+function mkCopy(b){navigator.clipboard&&navigator.clipboard.writeText(b.dataset.v).then(function(){var t=b.querySelector('em');var o=t.textContent;t.textContent=b.dataset.done;setTimeout(function(){t.textContent=o},1500)})}
+function mkMenu(){document.getElementById('drawer').classList.toggle('open')}
+</script></head>
+<body><div class="top"><div class="in">
+<a class="brand" href="../zh-Hans/index.html"><img src="../assets/icon.png" alt="">ManabiKey</a><div class="sp"></div>
+<label class="lang"><select aria-label="Language" onchange="location.href=this.value"><option value="../ja/privacy.html">日本語</option><option value="../en/privacy.html">English</option><option value="../fr/privacy.html">Français</option><option value="../ko/privacy.html">한국어</option><option value="../zh-Hans/privacy.html" selected>简体中文</option><option value="../es/privacy.html">Español</option></select></label>
+<button class="menu-btn" aria-label="菜单" onclick="mkMenu()"><span></span><span></span><span></span></button>
+</div><nav class="drawer" id="drawer"><a href="../zh-Hans/index.html">支持</a><a href="../zh-Hans/privacy.html">隐私政策</a><a href="../zh-Hans/terms.html">使用条款</a></nav></div>
+<main class="doc"><h1>隐私政策</h1><p>本隐私政策说明 iPhone 应用“ManabiKey”（以下称“本应用”）处理哪些信息以及如何处理。</p>
+<h2>1. 基本原则</h2>
+<ul><li>本应用没有登录或注册账号的功能。</li><li>本应用不收集姓名、电子邮件地址、电话号码、住址等个人信息。</li><li>开发者没有用于接收用户信息的服务器。本应用记录的信息仅保存在用户的 iPhone 中，不会发送给开发者。</li></ul>
+<h2>2. 保存在设备中的信息</h2>
+<p>为提供功能，本应用会在用户的 iPhone 中保存以下信息。这些信息不会发送给开发者或第三方。</p>
+<ul><li>学习时间与学习记录：学习的开始和结束时间、学习时长与休息时长、目标（时间或任务名称）及是否达成、结束原因、解除限制的记录（日期时间、类型、紧急解除时所选的原因）</li><li>学习目标：目标名称与详情、学习时间、期间、休息日、所选的资格考试、每日计划和结转时间</li><li>应用设置：学习方式、每次学习时间、任务名称、休息时长与休息结束提醒设置、休息超时强制锁定设置、是否同意注意事项、试用期状态、限制应用的使用上限、结转设置、显示语言等</li><li>屏幕使用时间相关信息：选择限制的应用、类别和网站，学习期间限制应用的使用时间（分钟）</li><li>付费相关信息：是否正在使用付费方案及其到期日</li><li>节假日日历信息（可选）：仅在你选择使用节假日日历时，读取所选日历中日程的日期作为节假日并保存在设备上。日程内容不会发送到外部。未允许时仅将周六日视为休息日。</li></ul>
+<h2>3. 屏幕使用时间相关信息</h2>
+<ul><li>本应用使用 Apple 的屏幕使用时间框架（Family Controls、Device Activity、Managed Settings）来限制应用。</li><li>选择限制的应用和网站以 Apple 发放的识别信息（令牌）形式处理。本应用无法读取应用名称或浏览记录。</li><li>限制应用的使用时间根据 iOS 发出的“已使用几分钟”的通知计算，不会获取浏览内容等信息。</li><li>这些信息只在设备内使用，不会发送到外部。</li></ul>
+<h2>4. 付费相关信息</h2>
+<ul><li>付费方案的购买和付款通过 Apple 的 App Store 进行。本应用和开发者不会收到信用卡等支付信息。</li><li>为确认付费方案是否有效，本应用会在设备内从 Apple 接收购买信息（所购方案、购买日期、到期日等）。</li><li>购买信息的处理适用 Apple 的隐私政策。</li></ul>
+<h2>5. 向外部发送与向第三方提供</h2>
+<ul><li>本应用不会将用户信息发送到外部服务器，也没有内置广告或使用情况分析工具。</li><li>本应用不向第三方提供用户信息。</li><li>通知仅为在 iPhone 内生成的本地通知。</li></ul>
+<p>在以下情况下，信息会通过 Apple 的系统处理：</p>
+<ul><li>购买或确认付费方案时，iPhone 会与 Apple 通信。</li><li>如果开启了 iPhone 备份（如 iCloud 云备份），本应用的数据可能会包含在备份中。</li><li>如果在 iPhone 设置中允许“与 App 开发者共享”，Apple 可能会向开发者提供无法识别个人身份的崩溃信息和使用统计。</li></ul>
+<h2>6. 联系我们时的信息</h2>
+<p>通过电子邮件联系时，开发者仅为回复而使用你的邮件地址和咨询内容。邮件草稿中会填入应用版本和 iOS 版本以便排查问题，你可以在发送前删除。</p>
+<h2>7. 数据的保存与删除</h2>
+<ul><li>安装本应用期间，本应用的数据保存在设备中。</li><li>删除本应用后，设备中的所有数据都会被删除。开发者无法恢复已删除的数据。</li><li>可以在 iPhone“设置”中撤销屏幕使用时间权限。</li><li>付费方案的购买记录由 Apple 管理。</li></ul>
+<h2>8. 本隐私政策的变更</h2>
+<p>本隐私政策可能会随本应用功能的变更等而修改。修改后的内容自在本应用内发布时起生效。如有重要变更，将在本应用内通知。</p>
+<h2>9. 联系方式</h2>
+<p>有关信息处理的问题，请发送邮件至：<br><a href="mailto:manabikeysupport@gmail.com">manabikeysupport@gmail.com</a></p>
+<p>最后更新：2026年11月28日</p></main>
+<footer><div class="name">ManabiKey</div><nav><a href="../zh-Hans/privacy.html">隐私政策</a><span>|</span><a href="../zh-Hans/terms.html">使用条款</a></nav>
+<div class="c">© 2026 ManabiKey</div></footer>
+</body></html>

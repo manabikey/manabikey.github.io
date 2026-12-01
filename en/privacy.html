@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../assets/icon.png">
+<title>Privacy Policy – ManabiKey</title><style>
+:root{--o:#E8803A;--o2:#F59A4F;--pale:#FDF4EC;--chip:#FCE9DA;--fg:#1c1c1e;--sub:#6b6b70;--bg:#fff;--card:#fff;--line:#ececee;--foot:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--sub:#a1a1a6;--bg:#111113;--card:#1c1c1e;--line:#2c2c2e;--foot:#1a1a1c;--pale:#24190f;--chip:#3a2615}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--o)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);font-weight:800;font-size:24px;letter-spacing:-.01em}
+.brand img{width:44px;height:44px;border-radius:11px}
+.sp{flex:1}
+.lang{position:relative}
+.lang select{appearance:none;-webkit-appearance:none;border:none;background:transparent;color:var(--sub);font:inherit;font-size:15px;padding:6px 22px 6px 6px;cursor:pointer}
+.lang:after{content:"⌄";position:absolute;right:4px;top:2px;color:var(--sub);pointer-events:none}
+.menu-btn{border:none;background:none;padding:8px;cursor:pointer;color:var(--fg)}
+.menu-btn span{display:block;width:20px;height:2px;background:currentColor;margin:5px 0;border-radius:2px}
+.menu-btn span:last-child{width:14px}
+.drawer{display:none;max-width:960px;margin:0 auto;padding:0 20px 14px}
+.drawer.open{display:block}.drawer a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none;border-top:1px solid var(--line)}
+.hero{background:var(--pale);text-align:center;padding:48px 20px 56px}
+.hero .ic{width:96px;height:96px;border-radius:50%;background:var(--chip);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.eyebrow{color:var(--o);font-weight:700;letter-spacing:.04em;font-size:15px;margin:0 0 10px}
+.hero h1{margin:0 auto 16px;font-size:clamp(30px,7vw,46px);line-height:1.3;font-weight:900;letter-spacing:-.01em;max-width:720px}
+.hero p.sub{color:var(--sub);margin:0;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 56px}
+.center{text-align:center}.wrap h2{font-size:clamp(24px,5vw,30px);margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.row{display:flex;gap:16px;align-items:center;text-align:left}
+.badge{width:64px;height:64px;flex:none;border-radius:16px;background:var(--chip);display:flex;align-items:center;justify-content:center}
+.row b{display:block;font-size:20px}.row small{color:var(--sub);font-size:15px}
+.btn{display:block;margin:20px 0 14px;background:var(--o);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:16px}
+.btn:active{opacity:.85}
+.mailrow{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--sub);font-size:15px;word-break:break-all}
+.copy{border:none;background:none;color:var(--sub);cursor:pointer;padding:4px;display:flex;align-items:center;gap:4px;font:inherit;font-size:13px}
+h3.sec{font-size:24px;margin:40px 0 14px}
+details{border:1px solid var(--line);border-radius:18px;margin:0 0 12px;background:var(--card)}
+summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+details p{margin:0;padding:0 20px 18px;color:var(--sub)}
+.doc{max-width:760px;margin:0 auto;padding:36px 20px 56px}
+.doc h1{font-size:clamp(26px,6vw,34px);margin:0 0 6px}
+.doc h2{font-size:18px;margin:30px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+.doc li{margin:4px 0}
+footer{background:var(--foot);text-align:center;padding:36px 20px 44px;color:var(--sub)}
+footer .name{font-size:24px;font-weight:600;color:var(--fg);margin-bottom:8px}
+footer nav a{color:var(--sub);text-decoration:none;margin:0 14px}footer nav span{opacity:.5}
+footer .c{margin-top:12px;font-size:15px}
+</style><script>
+function mkCopy(b){navigator.clipboard&&navigator.clipboard.writeText(b.dataset.v).then(function(){var t=b.querySelector('em');var o=t.textContent;t.textContent=b.dataset.done;setTimeout(function(){t.textContent=o},1500)})}
+function mkMenu(){document.getElementById('drawer').classList.toggle('open')}
+</script></head>
+<body><div class="top"><div class="in">
+<a class="brand" href="../en/index.html"><img src="../assets/icon.png" alt="">ManabiKey</a><div class="sp"></div>
+<label class="lang"><select aria-label="Language" onchange="location.href=this.value"><option value="../ja/privacy.html">日本語</option><option value="../en/privacy.html" selected>English</option><option value="../fr/privacy.html">Français</option><option value="../ko/privacy.html">한국어</option><option value="../zh-Hans/privacy.html">简体中文</option><option value="../es/privacy.html">Español</option></select></label>
+<button class="menu-btn" aria-label="Menu" onclick="mkMenu()"><span></span><span></span><span></span></button>
+</div><nav class="drawer" id="drawer"><a href="../en/index.html">Support</a><a href="../en/privacy.html">Privacy Policy</a><a href="../en/terms.html">Terms of Use</a></nav></div>
+<main class="doc"><h1>Privacy Policy</h1><p>This Privacy Policy explains what information the iPhone app &quot;ManabiKey&quot; (the &quot;App&quot;) handles and how.</p>
+<h2>1. Our approach</h2>
+<ul><li>The App has no login or account registration.</li><li>The App does not collect personal information such as your name, email address, phone number or address.</li><li>The developer has no server for receiving your information. Everything the App records is stored only on your iPhone and is never sent to the developer.</li></ul>
+<h2>2. Information stored on your device</h2>
+<p>To provide its features, the App stores the following on your iPhone. None of it is sent to the developer or third parties.</p>
+<ul><li>Study time and history: start and end times of study sessions, time spent studying and on breaks, the goal (time or task name) and whether it was reached, how sessions ended, and unlock records (date, time, type, and the reason chosen for an emergency unlock)</li><li>Study goals: goal name and details, study time, period, days off, chosen exam or certification, daily plans and carried-over time</li><li>App settings: study mode, study time per session, task name, break length and break-end alert settings, break-overrun lock setting, whether you agreed to the notice, trial status, limited app allowance, carry-over settings, display language, and so on</li><li>Screen Time–related information: the apps, categories and websites you chose to limit, and the minutes limited apps were used while studying</li><li>Purchase-related information: whether the paid plan is active and its expiry date</li><li>Holiday calendar information (optional): only if you choose to use holiday calendars, the dates of events in the calendars you select are read as holidays and stored on your device. Event details are never sent anywhere. Without permission, only Saturdays and Sundays are treated as days off.</li></ul>
+<h2>3. Screen Time–related information</h2>
+<ul><li>The App limits apps using Apple&#x27;s Screen Time frameworks (Family Controls, Device Activity, Managed Settings).</li><li>The apps and websites you choose are handled as identifiers (tokens) issued by Apple. The App cannot read app names or your browsing history.</li><li>Limited app usage is counted from notifications from iOS about how many minutes were used. The App does not get what you viewed.</li><li>This information is used only on your device and is not sent anywhere.</li></ul>
+<h2>4. Purchase-related information</h2>
+<ul><li>Paid plan purchases and payments are made through Apple&#x27;s App Store. Neither the App nor the developer receives your payment information, such as credit card details.</li><li>To check whether the paid plan is active, the App receives purchase information from Apple on your device (plan, purchase date, expiry date, and so on).</li><li>Apple&#x27;s Privacy Policy applies to purchase information.</li></ul>
+<h2>5. Sending to outside parties</h2>
+<ul><li>The App does not send your information to any external server. It contains no advertising or analytics tools.</li><li>The App does not share your information with third parties.</li><li>Notifications are created on your iPhone only (local notifications).</li></ul>
+<p>In the following cases, information is handled through Apple&#x27;s systems:</p>
+<ul><li>Your iPhone communicates with Apple when you buy or verify the paid plan.</li><li>If iPhone backups (such as iCloud Backup) are on, the App&#x27;s data may be included in them.</li><li>If you allow &quot;Share with App Developers&quot; in iPhone Settings, Apple may provide the developer with crash reports and usage statistics that do not identify you.</li></ul>
+<h2>6. When you contact us</h2>
+<p>If you contact us by email, the developer uses your email address and message only to reply. The email draft includes the App version and iOS version to help with troubleshooting; you can delete them before sending.</p>
+<h2>7. Storage and deletion</h2>
+<ul><li>The App&#x27;s data stays on your device while the App is installed.</li><li>Deleting the App deletes all of its data on your device. The developer cannot restore deleted data.</li><li>You can turn off Screen Time access in the iPhone Settings app.</li><li>Records of paid plan purchases are managed by Apple.</li></ul>
+<h2>8. Changes to this Privacy Policy</h2>
+<p>This Privacy Policy may change, for example when the App&#x27;s features change. The updated policy takes effect when it is posted in the App. Important changes will be announced in the App.</p>
+<h2>9. Contact</h2>
+<p>For questions about how information is handled, please email:<br><a href="mailto:manabikeysupport@gmail.com">manabikeysupport@gmail.com</a></p>
+<p>Last updated: November 28, 2026</p></main>
+<footer><div class="name">ManabiKey</div><nav><a href="../en/privacy.html">Privacy Policy</a><span>|</span><a href="../en/terms.html">Terms of Use</a></nav>
+<div class="c">© 2026 ManabiKey</div></footer>
+</body></html>

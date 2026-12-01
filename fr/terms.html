@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../assets/icon.png">
+<title>Conditions d&#x27;utilisation – ManabiKey</title><style>
+:root{--o:#E8803A;--o2:#F59A4F;--pale:#FDF4EC;--chip:#FCE9DA;--fg:#1c1c1e;--sub:#6b6b70;--bg:#fff;--card:#fff;--line:#ececee;--foot:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--sub:#a1a1a6;--bg:#111113;--card:#1c1c1e;--line:#2c2c2e;--foot:#1a1a1c;--pale:#24190f;--chip:#3a2615}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--o)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);font-weight:800;font-size:24px;letter-spacing:-.01em}
+.brand img{width:44px;height:44px;border-radius:11px}
+.sp{flex:1}
+.lang{position:relative}
+.lang select{appearance:none;-webkit-appearance:none;border:none;background:transparent;color:var(--sub);font:inherit;font-size:15px;padding:6px 22px 6px 6px;cursor:pointer}
+.lang:after{content:"⌄";position:absolute;right:4px;top:2px;color:var(--sub);pointer-events:none}
+.menu-btn{border:none;background:none;padding:8px;cursor:pointer;color:var(--fg)}
+.menu-btn span{display:block;width:20px;height:2px;background:currentColor;margin:5px 0;border-radius:2px}
+.menu-btn span:last-child{width:14px}
+.drawer{display:none;max-width:960px;margin:0 auto;padding:0 20px 14px}
+.drawer.open{display:block}.drawer a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none;border-top:1px solid var(--line)}
+.hero{background:var(--pale);text-align:center;padding:48px 20px 56px}
+.hero .ic{width:96px;height:96px;border-radius:50%;background:var(--chip);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.eyebrow{color:var(--o);font-weight:700;letter-spacing:.04em;font-size:15px;margin:0 0 10px}
+.hero h1{margin:0 auto 16px;font-size:clamp(30px,7vw,46px);line-height:1.3;font-weight:900;letter-spacing:-.01em;max-width:720px}
+.hero p.sub{color:var(--sub);margin:0;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 56px}
+.center{text-align:center}.wrap h2{font-size:clamp(24px,5vw,30px);margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.row{display:flex;gap:16px;align-items:center;text-align:left}
+.badge{width:64px;height:64px;flex:none;border-radius:16px;background:var(--chip);display:flex;align-items:center;justify-content:center}
+.row b{display:block;font-size:20px}.row small{color:var(--sub);font-size:15px}
+.btn{display:block;margin:20px 0 14px;background:var(--o);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:16px}
+.btn:active{opacity:.85}
+.mailrow{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--sub);font-size:15px;word-break:break-all}
+.copy{border:none;background:none;color:var(--sub);cursor:pointer;padding:4px;display:flex;align-items:center;gap:4px;font:inherit;font-size:13px}
+h3.sec{font-size:24px;margin:40px 0 14px}
+details{border:1px solid var(--line);border-radius:18px;margin:0 0 12px;background:var(--card)}
+summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+details p{margin:0;padding:0 20px 18px;color:var(--sub)}
+.doc{max-width:760px;margin:0 auto;padding:36px 20px 56px}
+.doc h1{font-size:clamp(26px,6vw,34px);margin:0 0 6px}
+.doc h2{font-size:18px;margin:30px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+.doc li{margin:4px 0}
+footer{background:var(--foot);text-align:center;padding:36px 20px 44px;color:var(--sub)}
+footer .name{font-size:24px;font-weight:600;color:var(--fg);margin-bottom:8px}
+footer nav a{color:var(--sub);text-decoration:none;margin:0 14px}footer nav span{opacity:.5}
+footer .c{margin-top:12px;font-size:15px}
+</style><script>
+function mkCopy(b){navigator.clipboard&&navigator.clipboard.writeText(b.dataset.v).then(function(){var t=b.querySelector('em');var o=t.textContent;t.textContent=b.dataset.done;setTimeout(function(){t.textContent=o},1500)})}
+function mkMenu(){document.getElementById('drawer').classList.toggle('open')}
+</script></head>
+<body><div class="top"><div class="in">
+<a class="brand" href="../fr/index.html"><img src="../assets/icon.png" alt="">ManabiKey</a><div class="sp"></div>
+<label class="lang"><select aria-label="Language" onchange="location.href=this.value"><option value="../ja/terms.html">日本語</option><option value="../en/terms.html">English</option><option value="../fr/terms.html" selected>Français</option><option value="../ko/terms.html">한국어</option><option value="../zh-Hans/terms.html">简体中文</option><option value="../es/terms.html">Español</option></select></label>
+<button class="menu-btn" aria-label="Menu" onclick="mkMenu()"><span></span><span></span><span></span></button>
+</div><nav class="drawer" id="drawer"><a href="../fr/index.html">Assistance</a><a href="../fr/privacy.html">Politique de confidentialité</a><a href="../fr/terms.html">Conditions d'utilisation</a></nav></div>
+<main class="doc"><h1>Conditions d&#x27;utilisation</h1><p>Les présentes conditions d&#x27;utilisation (les « Conditions ») fixent les règles d&#x27;utilisation de l&#x27;appli iPhone « ManabiKey » (l&#x27;« Appli »). Lis-les avant d&#x27;utiliser l&#x27;Appli. En utilisant l&#x27;Appli, tu acceptes ces Conditions.</p>
+<h2>1. Objet de l&#x27;Appli</h2>
+<p>L&#x27;Appli t&#x27;aide à étudier en gérant tes objectifs, en minutant l&#x27;étude et les pauses, et en limitant des applis pendant que tu étudies.</p>
+<h2>2. Aucune garantie de résultat</h2>
+<ul><li>L&#x27;Appli ne garantit ni résultats d&#x27;apprentissage, ni meilleures notes, ni réussite à un examen ou une certification.</li><li>Les heures d&#x27;étude indiquées pour les examens sont des valeurs de référence fondées sur des informations publiques. Leur exactitude et leur actualité ne sont pas garanties.</li><li>Les plans d&#x27;étude et les propositions d&#x27;ajustement sont des estimations calculées à partir de tes saisies et de ton historique.</li></ul>
+<h2>3. Limites d&#x27;applis et contraintes d&#x27;iOS</h2>
+<ul><li>Les limites utilisent le cadre Temps d&#x27;écran d&#x27;Apple (Family Controls). Tu dois autoriser l&#x27;accès à Temps d&#x27;écran pour les utiliser.</li><li>Pendant l&#x27;étude, toutes les applis sont limitées, y compris celles installées ensuite, sauf celles que tu enregistres comme « Autorisées » ou « Limitées dans le temps ». Après la première configuration, les changements de classement prennent effet 24 heures plus tard. Les limites commencent quand tu lances l&#x27;étude et sont levées pendant les pauses et après la fin. Tant que l&#x27;objectif (temps ou tâche) n&#x27;est pas atteint, tu ne peux pas faire de pause ni terminer normalement ; pour lever les limites avant, utilise le déblocage d&#x27;urgence dans Réglages.</li><li>En raison du fonctionnement d&#x27;iOS, les limites peuvent commencer ou se terminer avec quelques minutes de décalage.</li><li>Certaines applis et fonctions ne peuvent pas être limitées à cause d&#x27;iOS. Les limites peuvent aussi mal fonctionner en cas de bug ou de changement d&#x27;iOS.</li><li>Le temps d&#x27;utilisation des applis limitées est compté à partir des durées signalées par iOS et peut légèrement différer de l&#x27;usage réel.</li><li>Certaines actions qui assouplissent les limites, comme terminer ou modifier un objectif, prennent effet le lendemain si l&#x27;objectif du jour n&#x27;est pas atteint.</li><li>Ne limite pas les applis qui te servent à joindre quelqu&#x27;un, comme Téléphone et Messages (mets-les dans « Toujours autorisées » pour les utiliser pendant l&#x27;étude). L&#x27;appel d&#x27;urgence SOS et les appels d&#x27;urgence depuis l&#x27;écran verrouillé font partie d&#x27;iOS et ne sont jamais limités par l&#x27;Appli.</li><li>Si tu retires l&#x27;accès à Temps d&#x27;écran dans Réglages ou si tu supprimes l&#x27;Appli, les limites de l&#x27;Appli sont levées.</li><li>Si tu règles un verrouillage après dépassement de pause, les limites de l&#x27;étude reviennent automatiquement après ce délai (désactivé par défaut). Ta première session est un essai pendant lequel les limites se règlent immédiatement.</li></ul>
+<h2>4. Déblocage d&#x27;urgence</h2>
+<ul><li>Le déblocage d&#x27;urgence est toujours gratuit et disponible à tout moment, sans attente ni condition. Il supprime immédiatement toutes les limites de l&#x27;Appli.</li><li>La date et l&#x27;heure de chaque déblocage d&#x27;urgence, ainsi que le motif choisi (facultatif), sont enregistrés sur ton appareil.</li><li>Si tu dois contacter quelqu&#x27;un en urgence, utilise le déblocage d&#x27;urgence sans hésiter.</li></ul>
+<h2>5. Offre payante (ManabiKey Pro)</h2>
+<ul><li>L&#x27;offre payante est un abonnement mensuel ou annuel à renouvellement automatique. L&#x27;achat et le paiement passent par l&#x27;App Store d&#x27;Apple. Le prix est celui affiché sur l&#x27;écran d&#x27;achat.</li><li>L&#x27;essai gratuit est réservé aux personnes éligibles. À la fin de l&#x27;essai, l&#x27;offre payante démarre automatiquement sauf annulation.</li><li>L&#x27;abonnement se renouvelle automatiquement sauf annulation au moins 24 heures avant la fin de la période en cours. Le renouvellement est facturé dans les 24 heures précédant la fin de la période.</li><li>Tu peux annuler depuis les abonnements de ton compte Apple dans l&#x27;app Réglages, ou via « Gérer l&#x27;abonnement » sur l&#x27;écran de l&#x27;offre payante. Supprimer l&#x27;Appli n&#x27;annule pas l&#x27;abonnement.</li><li>Les remboursements suivent les procédures et conditions d&#x27;Apple. Le développeur ne peut pas effectuer de remboursement.</li><li>En cas de changement d&#x27;appareil, utilise « Restaurer les achats » dans l&#x27;Appli.</li><li>Si l&#x27;offre payante prend fin, ton historique, tes objectifs et tes autres données ne sont pas supprimés ; seules les fonctions payantes deviennent indisponibles. Si l&#x27;offre prend fin pendant une concentration, celle-ci continue normalement.</li></ul>
+<h2>6. Interdictions</h2>
+<p>Il est interdit de :</p>
+<ul><li>Enfreindre la loi ou l&#x27;ordre public et les bonnes mœurs</li><li>Utiliser l&#x27;Appli pour limiter ou surveiller l&#x27;appareil d&#x27;une autre personne sans son consentement</li><li>Modifier l&#x27;Appli, en faire de l&#x27;ingénierie inverse ou utiliser les fonctions payantes par des moyens illégitimes</li><li>Perturber le fonctionnement de l&#x27;Appli ou l&#x27;activité du développeur</li></ul>
+<h2>7. Limitation de responsabilité</h2>
+<ul><li>Le développeur ne garantit pas que l&#x27;Appli soit complète, exacte ou disponible en continu, ni qu&#x27;elle convienne à un usage particulier.</li><li>Les données de l&#x27;Appli sont stockées uniquement sur ton appareil. En cas de perte (panne, perte de l&#x27;appareil, suppression de l&#x27;Appli…), le développeur ne peut pas les récupérer.</li><li>Le développeur n&#x27;est pas responsable des dommages survenus sans faute de sa part, par exemple liés au fonctionnement, aux bugs ou aux changements d&#x27;iOS.</li><li>Si un dommage résulte d&#x27;une faute du développeur, celui-ci en est responsable. Sauf faute intentionnelle ou faute lourde, sa responsabilité est limitée aux dommages directs normalement prévisibles.</li><li>Ces Conditions ne limitent pas les droits que te confèrent le droit de la consommation ou toute autre loi applicable. Si une partie de ces Conditions est jugée invalide, le reste demeure en vigueur.</li></ul>
+<h2>8. Modification des Conditions</h2>
+<p>Le développeur peut modifier ces Conditions dans le respect de la loi applicable. Avant l&#x27;entrée en vigueur d&#x27;une modification, il en annonce le contenu et la date d&#x27;effet dans l&#x27;Appli ou par un autre moyen approprié.</p>
+<h2>9. Contact</h2>
+<p>Pour toute question sur ces Conditions, écris à :<br><a href="mailto:manabikeysupport@gmail.com">manabikeysupport@gmail.com</a></p>
+<p>Dernière mise à jour : 28 novembre 2026</p></main>
+<footer><div class="name">ManabiKey</div><nav><a href="../fr/privacy.html">Politique de confidentialité</a><span>|</span><a href="../fr/terms.html">Conditions d'utilisation</a></nav>
+<div class="c">© 2026 ManabiKey</div></footer>
+</body></html>

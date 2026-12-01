@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../assets/icon.png">
+<title>使用条款 – ManabiKey</title><style>
+:root{--o:#E8803A;--o2:#F59A4F;--pale:#FDF4EC;--chip:#FCE9DA;--fg:#1c1c1e;--sub:#6b6b70;--bg:#fff;--card:#fff;--line:#ececee;--foot:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--sub:#a1a1a6;--bg:#111113;--card:#1c1c1e;--line:#2c2c2e;--foot:#1a1a1c;--pale:#24190f;--chip:#3a2615}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--o)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);font-weight:800;font-size:24px;letter-spacing:-.01em}
+.brand img{width:44px;height:44px;border-radius:11px}
+.sp{flex:1}
+.lang{position:relative}
+.lang select{appearance:none;-webkit-appearance:none;border:none;background:transparent;color:var(--sub);font:inherit;font-size:15px;padding:6px 22px 6px 6px;cursor:pointer}
+.lang:after{content:"⌄";position:absolute;right:4px;top:2px;color:var(--sub);pointer-events:none}
+.menu-btn{border:none;background:none;padding:8px;cursor:pointer;color:var(--fg)}
+.menu-btn span{display:block;width:20px;height:2px;background:currentColor;margin:5px 0;border-radius:2px}
+.menu-btn span:last-child{width:14px}
+.drawer{display:none;max-width:960px;margin:0 auto;padding:0 20px 14px}
+.drawer.open{display:block}.drawer a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none;border-top:1px solid var(--line)}
+.hero{background:var(--pale);text-align:center;padding:48px 20px 56px}
+.hero .ic{width:96px;height:96px;border-radius:50%;background:var(--chip);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.eyebrow{color:var(--o);font-weight:700;letter-spacing:.04em;font-size:15px;margin:0 0 10px}
+.hero h1{margin:0 auto 16px;font-size:clamp(30px,7vw,46px);line-height:1.3;font-weight:900;letter-spacing:-.01em;max-width:720px}
+.hero p.sub{color:var(--sub);margin:0;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 56px}
+.center{text-align:center}.wrap h2{font-size:clamp(24px,5vw,30px);margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.row{display:flex;gap:16px;align-items:center;text-align:left}
+.badge{width:64px;height:64px;flex:none;border-radius:16px;background:var(--chip);display:flex;align-items:center;justify-content:center}
+.row b{display:block;font-size:20px}.row small{color:var(--sub);font-size:15px}
+.btn{display:block;margin:20px 0 14px;background:var(--o);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:18px;padding:16px;border-radius:16px}
+.btn:active{opacity:.85}
+.mailrow{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--sub);font-size:15px;word-break:break-all}
+.copy{border:none;background:none;color:var(--sub);cursor:pointer;padding:4px;display:flex;align-items:center;gap:4px;font:inherit;font-size:13px}
+h3.sec{font-size:24px;margin:40px 0 14px}
+details{border:1px solid var(--line);border-radius:18px;margin:0 0 12px;background:var(--card)}
+summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+details p{margin:0;padding:0 20px 18px;color:var(--sub)}
+.doc{max-width:760px;margin:0 auto;padding:36px 20px 56px}
+.doc h1{font-size:clamp(26px,6vw,34px);margin:0 0 6px}
+.doc h2{font-size:18px;margin:30px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+.doc li{margin:4px 0}
+footer{background:var(--foot);text-align:center;padding:36px 20px 44px;color:var(--sub)}
+footer .name{font-size:24px;font-weight:600;color:var(--fg);margin-bottom:8px}
+footer nav a{color:var(--sub);text-decoration:none;margin:0 14px}footer nav span{opacity:.5}
+footer .c{margin-top:12px;font-size:15px}
+</style><script>
+function mkCopy(b){navigator.clipboard&&navigator.clipboard.writeText(b.dataset.v).then(function(){var t=b.querySelector('em');var o=t.textContent;t.textContent=b.dataset.done;setTimeout(function(){t.textContent=o},1500)})}
+function mkMenu(){document.getElementById('drawer').classList.toggle('open')}
+</script></head>
+<body><div class="top"><div class="in">
+<a class="brand" href="../zh-Hans/index.html"><img src="../assets/icon.png" alt="">ManabiKey</a><div class="sp"></div>
+<label class="lang"><select aria-label="Language" onchange="location.href=this.value"><option value="../ja/terms.html">日本語</option><option value="../en/terms.html">English</option><option value="../fr/terms.html">Français</option><option value="../ko/terms.html">한국어</option><option value="../zh-Hans/terms.html" selected>简体中文</option><option value="../es/terms.html">Español</option></select></label>
+<button class="menu-btn" aria-label="菜单" onclick="mkMenu()"><span></span><span></span><span></span></button>
+</div><nav class="drawer" id="drawer"><a href="../zh-Hans/index.html">支持</a><a href="../zh-Hans/privacy.html">隐私政策</a><a href="../zh-Hans/terms.html">使用条款</a></nav></div>
+<main class="doc"><h1>使用条款</h1><p>本使用条款（以下称“本条款”）规定了 iPhone 应用“ManabiKey”（以下称“本应用”）的使用条件。使用本应用前请阅读本条款。使用本应用即视为同意本条款。</p>
+<h2>1. 本应用的目的</h2>
+<p>本应用通过管理学习目标、学习与休息计时以及学习期间限制应用，帮助用户本人学习。</p>
+<h2>2. 不保证学习效果</h2>
+<ul><li>本应用不保证学习效果、成绩提高或通过任何资格考试。</li><li>各资格考试的学习时间参考值基于公开信息，不保证其准确性或时效性。</li><li>学习计划和调整建议是根据输入内容和记录计算出的参考值。</li></ul>
+<h2>3. 应用限制功能与 iOS 的限制</h2>
+<ul><li>应用限制功能使用 Apple 的屏幕使用时间（Family Controls）。使用前需要用户本人允许屏幕使用时间权限。</li><li>学习期间，除用户本人登记为“可用”或“限时使用”的应用外，所有应用（包括新安装的应用）都是限制对象。首次设置之后，应用分类的更改将在24小时后生效。开始学习时开始限制，休息期间和结束学习后不限制。达成学习目标（时间或任务）之前，无法正常休息或结束；如需中途解除限制，请使用设置中的“紧急解除”。</li><li>由于 iOS 的机制，限制的开始和解除时间可能会有几分钟的误差。</li><li>由于 iOS 的限制，部分应用和功能无法被限制。此外，如果 iOS 出现故障或规格变更，限制可能无法正常工作。</li><li>限制应用的使用时间根据 iOS 报告的使用时间计算，可能与实际使用时间略有差异。</li><li>结束或更改学习目标等放宽限制的部分操作，如果当天目标尚未完成，将从第二天起生效。</li><li>请不要限制电话、信息等用于联系的应用（放入“始终可用”后，学习期间也能使用）。iPhone 的紧急 SOS 和锁定屏幕上的紧急呼叫属于 iOS 功能，本应用不会限制。</li><li>如果在 iPhone 设置中撤销屏幕使用时间权限或删除本应用，本应用设置的限制将被解除。</li><li>如果设置了休息超时强制锁定，休息超出设定时间后，会自动恢复与学习时相同的应用限制（默认“无”）。首次学习为试用期，学习期间也可立即更改限制设置。</li></ul>
+<h2>4. 紧急解除</h2>
+<ul><li>紧急解除随时免费可用，无需等待，没有条件，会立即解除本应用设置的所有限制。</li><li>每次紧急解除的日期时间以及所选原因（可选）会记录在设备中。</li><li>需要紧急联系他人时，请毫不犹豫地使用紧急解除。</li></ul>
+<h2>5. 付费方案（ManabiKey Pro）</h2>
+<ul><li>付费方案为按月或按年自动续订的订阅。购买和付款通过 Apple 的 App Store 进行，价格以购买页面显示的金额为准。</li><li>免费试用仅限符合条件的用户。试用结束后，除非取消，否则将自动转为付费方案。</li><li>除非在当前周期结束前至少 24 小时取消，否则订阅将自动续订。续订费用将在周期结束前 24 小时内收取。</li><li>可在 iPhone“设置”中的 Apple 账户订阅里取消，或在本应用付费方案页面的“管理订阅”中取消。仅删除应用不会取消订阅。</li><li>退款按照 Apple 规定的方式和条件处理。开发者无法办理退款。</li><li>更换设备时，可通过本应用的“恢复购买”恢复付费方案。</li><li>付费方案结束后，学习记录和目标等数据不会被删除，只是无法使用付费功能。如果在专注期间付费方案结束，该次专注将照常继续。</li></ul>
+<h2>6. 禁止事项</h2>
+<p>用户不得进行以下行为：</p>
+<ul><li>违反法律法规或公序良俗的行为</li><li>未经他人同意，使用本应用限制或监视他人设备的行为</li><li>篡改本应用、进行逆向工程或以不正当方式使用付费功能的行为</li><li>妨碍本应用或开发者运营的行为</li></ul>
+<h2>7. 免责声明</h2>
+<ul><li>开发者不保证本应用运行的完整性、准确性、持续性，也不保证其符合用户的特定目的。</li><li>本应用的数据仅保存在用户的设备中。因设备故障、丢失或删除应用等导致数据丢失时，开发者无法恢复。</li><li>对于因 iOS 的规格、故障或变更等非开发者责任事由造成的损失，开发者不承担责任。</li><li>因开发者的责任事由给用户造成损失时，开发者承担赔偿责任。但除开发者存在故意或重大过失的情形外，赔偿范围限于通常会产生的直接损失。</li><li>本条款不限制消费者保护法等适用法律赋予用户的权利。本条款的部分内容依法被认定无效时，其余部分仍然有效。</li></ul>
+<h2>8. 条款的变更</h2>
+<p>开发者可在适用法律允许的范围内变更本条款。变更时，将在生效日之前通过在本应用内公告等适当方式告知变更内容和生效日期。</p>
+<h2>9. 联系方式</h2>
+<p>有关本条款的问题，请发送邮件至：<br><a href="mailto:manabikeysupport@gmail.com">manabikeysupport@gmail.com</a></p>
+<p>最后更新：2026年11月28日</p></main>
+<footer><div class="name">ManabiKey</div><nav><a href="../zh-Hans/privacy.html">隐私政策</a><span>|</span><a href="../zh-Hans/terms.html">使用条款</a></nav>
+<div class="c">© 2026 ManabiKey</div></footer>
+</body></html>
